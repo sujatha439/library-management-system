@@ -2,6 +2,9 @@
 
 A full-stack, production-style **Smart Library Management System** built with **React (Vite)**, **Tailwind CSS**, **Node.js**, **Express.js**, and **MongoDB (Mongoose)**.
 
+- **Live App:** https://library-management-system-ehpz.netlify.app
+- **Live API Health Check:** https://libraflow-api.onrender.com/api/health
+
 ---
 
 ## Features
