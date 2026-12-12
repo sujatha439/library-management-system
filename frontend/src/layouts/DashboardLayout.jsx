@@ -21,6 +21,7 @@ import {
 import { useAuth } from '../context/AuthContext';
 import NotificationCenter from '../components/NotificationCenter';
 import QRScannerModal from '../components/QRScannerModal';
+import AppFooter from '../components/AppFooter';
 
 const NAV_BY_ROLE = {
   admin: [
@@ -188,6 +189,7 @@ export default function DashboardLayout() {
         <main className="flex-1 p-4 sm:p-6 lg:p-8 max-w-7xl w-full mx-auto">
           <Outlet />
         </main>
+        <AppFooter />
       </div>
 
       {isStaff && (

@@ -122,9 +122,15 @@ npm run dev
 
 ## Live Links
 
-- **Frontend (React):** _Add your Vercel/Netlify URL here_
-- **Backend API (Express):** _Add your Render/Railway URL here_ (Health check: `/api/health`)
-- **Portfolio:** _Add your live portfolio URL here_
+- **Frontend (React):** https://library-management-system-ehpz.netlify.app
+- **Backend API (Express):** https://libraflow-api.onrender.com (Health check: https://libraflow-api.onrender.com/api/health)
+- **Portfolio:** https://sujatha439.github.io/portfolio/
+
+---
+
+## Attribution
+
+Made by me while learning “Full-Stack Web Developer: Zero to Job-Ready” with TTA Africa · [ttaafrica.com](https://ttaafrica.com)
 
 ---
 

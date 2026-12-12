@@ -4,6 +4,7 @@ import { Library, ShieldCheck, BookOpenCheck, GraduationCap, Lock, Mail, ArrowRi
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
 import { getRoleDashboardPath } from '../components/ProtectedRoute';
+import AppFooter from '../components/AppFooter';
 import api from '../services/api';
 
 const PORTALS = [
@@ -284,6 +285,7 @@ export default function LoginPage({ defaultPortal = 'all' }) {
               </Link>
             )}
           </div>
+          <AppFooter className="mt-8 border-t border-slate-200/70" />
         </div>
       </div>
     </div>
